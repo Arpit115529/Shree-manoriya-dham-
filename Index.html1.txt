@@ -1,0 +1,16 @@
+
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>श्री मनोरिया धाम</title>
+</head>
+<body>
+    <h1>🙏 श्री मनोरिया धाम 🙏</h1>
+    <h2>मनोरिया वाले बालाजी</h2>
+    <p>आप सभी भक्तों का हार्दिक स्वागत है।</p>
+    <p>जय श्री बालाजी महाराज</p>
+</body>
+</html>
+
